@@ -12,15 +12,15 @@ The goal of SHADOW PROTOCOL is to build a tactical shooter featuring intense gam
 
 ## 📚 Wiki Navigation
 
-- [[About the Game](https://chatgpt.com/c/About-the-Game)](About-the-Game)
-- [[Game Modes](https://chatgpt.com/c/Game-Modes)](Game-Modes)
-- [[Operators](https://chatgpt.com/c/Operators)](Operators)
-- [[Weapons](https://chatgpt.com/c/Weapons)](Weapons)
-- [[Maps and Environments](https://chatgpt.com/c/Maps-and-Environments)](Maps-and-Environments)
-- [[Lobby System](https://chatgpt.com/c/Lobby-System)](Lobby-System)
-- [[Development Roadmap](https://chatgpt.com/c/Development-Roadmap)](Development-Roadmap)
-- [[Technical Documentation](https://chatgpt.com/c/Technical-Documentation)](Technical-Documentation)
-- [[Changelog](https://chatgpt.com/c/Changelog)](Changelog)
+- [[About the Game](https://chatgpt.com/c/About-the-Game)]
+- [[Game Modes](https://chatgpt.com/c/Game-Modes)]
+- [[Operators](https://chatgpt.com/c/Operators)]
+- [[Weapons](https://chatgpt.com/c/Weapons)]
+- [[Maps and Environments](https://chatgpt.com/c/Maps-and-Environments)]
+- [[Lobby System](https://chatgpt.com/c/Lobby-System)]
+- [[Development Roadmap](https://chatgpt.com/c/Development-Roadmap)]
+- [[Technical Documentation](https://chatgpt.com/c/Technical-Documentation)]
+- [[Changelog](https://chatgpt.com/c/Changelog)]
 
 ## 🚧 Current Development Focus
 
